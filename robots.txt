@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wailianbot1.github.io/zhen-mktiyu-com/sitemap.xml
